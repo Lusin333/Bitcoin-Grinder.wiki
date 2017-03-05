@@ -1,6 +1,6 @@
 Welcome to the Grinder-of-Bitcoin wiki!
 
-Is mining bitcoins too complicated? Do you wish mining bitcoins was a simple task? Look no further! Your confusion is gone due to the Bitcoin Grinder!
+Is mining bitcoins too complicated? Do you wish mining bitcoins was easy, peasy, lemon squeezy? 
 
 With the Bitcoin Grinder, making legit profit with bitcoins is now within your grasp!
 
